@@ -12,3 +12,6 @@ Zu finden:
 [Text Styling Beispiele](https://github.com/AleynaYasal/Wiki-test-1/wiki/Styling-Text)
 
 [Tabelle](https://github.com/AleynaYasal/Wiki-test-1/wiki/Tabellenbeispiel)
+
+### Infos:
+- Seitengruppierung nur in der Custom Sidebar nicht über Pages!
