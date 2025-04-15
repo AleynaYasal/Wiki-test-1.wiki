@@ -7,4 +7,6 @@ Zu finden:
 * [Organisatorisches](https://github.com/AleynaYasal/Wiki-test-1/wiki/%F0%9F%93%81-Organisatorisches) 
 * etc
 
-[Markdown Formatting](https://www.freecodecamp.org/news/github-flavored-markdown-syntax-examples/)
+[Markdown Formatting Tut](https://www.freecodecamp.org/news/github-flavored-markdown-syntax-examples/)
+
+[Text Styling Beispiele](https://github.com/AleynaYasal/Wiki-test-1/wiki/Styling-Text)
