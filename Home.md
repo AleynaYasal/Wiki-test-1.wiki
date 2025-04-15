@@ -10,3 +10,5 @@ Zu finden:
 [Markdown Formatting Tut](https://www.freecodecamp.org/news/github-flavored-markdown-syntax-examples/)
 
 [Text Styling Beispiele](https://github.com/AleynaYasal/Wiki-test-1/wiki/Styling-Text)
+
+[Tabelle](https://github.com/AleynaYasal/Wiki-test-1/wiki/Tabellenbeispiel)
