@@ -10,13 +10,9 @@
 
 <details>
   <summary>📈 Buchhaltung</summary>
-   <details>
-    <summary>Anleitung</summary>
-   sduhfhdsufhu
-   </details>
 
-   <details>
-    <summary>Infos</summary>
-sdifjijdsijgijf
+ * Anleitung
+ * Infos
+
 
 </details>
