@@ -10,7 +10,6 @@
 
 <details>
   <summary>📈 Buchhaltung</summary>
-
  * Anleitung
  * Infos
 
